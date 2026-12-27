@@ -69,6 +69,73 @@ Desarrollador Full Stack con formación técnica en electrónica, diagnóstico, 
 
 <img src="./assets/h04.svg" width="100%" alt="Proyectos destacados">
 
+### Proyectos recientes
+
+<div align="center">
+
+<h3>Cripta</h3>
+
+Gestor de contraseñas local para Linux y Android: sin cuentas ni nube.
+
+<img src="https://img.shields.io/badge/Rust-0D1424?style=for-the-badge&logo=rust&logoColor=22D3EE" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0D1424?style=for-the-badge&logo=tauri&logoColor=22D3EE" alt="Tauri"> <img src="https://img.shields.io/badge/JavaScript-0D1424?style=for-the-badge&logo=javascript&logoColor=22D3EE" alt="JavaScript"> <img src="https://img.shields.io/badge/C%C3%B3digo-privado-8B5CF6?style=for-the-badge" alt="Código privado">
+
+<img src="./assets/proyectos/cripta-inicio.webp" width="49%" alt="Cripta: inicio">
+<img src="./assets/proyectos/cripta-entradas.webp" width="49%" alt="Cripta: entradas">
+
+<br><br>
+
+<h3>Zyx Quant</h3>
+
+Plataforma de escritorio de trading asistido por IA, con gestión de riesgo. En desarrollo.
+
+<img src="https://img.shields.io/badge/Rust-0D1424?style=for-the-badge&logo=rust&logoColor=22D3EE" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0D1424?style=for-the-badge&logo=tauri&logoColor=22D3EE" alt="Tauri"> <img src="https://img.shields.io/badge/JavaScript-0D1424?style=for-the-badge&logo=javascript&logoColor=22D3EE" alt="JavaScript"> <img src="https://img.shields.io/badge/SQLite-0D1424?style=for-the-badge&logo=sqlite&logoColor=22D3EE" alt="SQLite"> <img src="https://img.shields.io/badge/C%C3%B3digo-privado-8B5CF6?style=for-the-badge" alt="Código privado">
+
+<img src="./assets/proyectos/zyx-quant-mercado.webp" width="49%" alt="Zyx Quant: mercado">
+<img src="./assets/proyectos/zyx-quant-riesgo.webp" width="49%" alt="Zyx Quant: riesgo">
+
+<br><br>
+
+<h3>Kraton</h3>
+
+App Android para el gimnasio: rutinas, entrenamientos, metas y progreso, sin conexión y sin anuncios.
+
+<img src="https://img.shields.io/badge/Kotlin-0D1424?style=for-the-badge&logo=kotlin&logoColor=22D3EE" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-0D1424?style=for-the-badge&logo=jetpackcompose&logoColor=22D3EE" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Android-0D1424?style=for-the-badge&logo=android&logoColor=22D3EE" alt="Android"> <img src="https://img.shields.io/badge/C%C3%B3digo-privado-8B5CF6?style=for-the-badge" alt="Código privado">
+
+<img src="./assets/proyectos/kraton-inicio.webp" width="24%" alt="Kraton: inicio">
+<img src="./assets/proyectos/kraton-entrenamiento.webp" width="24%" alt="Kraton: entrenamiento">
+<img src="./assets/proyectos/kraton-ejercicio.webp" width="24%" alt="Kraton: ejercicio">
+<img src="./assets/proyectos/kraton-progreso.webp" width="24%" alt="Kraton: progreso">
+
+<br><br>
+
+<h3><a href="https://github.com/MatiasFrutos/Dataryn-Z">Dataryn</a></h3>
+
+Cliente y administrador de PostgreSQL y SQLite, con asistente de IA.
+
+<img src="https://img.shields.io/badge/Rust-0D1424?style=for-the-badge&logo=rust&logoColor=22D3EE" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0D1424?style=for-the-badge&logo=tauri&logoColor=22D3EE" alt="Tauri"> <img src="https://img.shields.io/badge/JavaScript-0D1424?style=for-the-badge&logo=javascript&logoColor=22D3EE" alt="JavaScript"> <a href="https://github.com/MatiasFrutos/Dataryn-Z"><img src="https://img.shields.io/badge/C%C3%B3digo-p%C3%BAblico-34D399?style=for-the-badge&logo=github&logoColor=white" alt="Código público"></a>
+
+<img src="./assets/proyectos/dataryn-inicio.webp" width="49%" alt="Dataryn: inicio">
+<img src="./assets/proyectos/dataryn-consultas.webp" width="49%" alt="Dataryn: consultas">
+
+<br><br>
+
+<h3><a href="https://github.com/MatiasFrutos/Procly-Z">Procly</a></h3>
+
+Visor y administrador de procesos para Linux, en español, inglés y portugués.
+
+<img src="https://img.shields.io/badge/Rust-0D1424?style=for-the-badge&logo=rust&logoColor=22D3EE" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0D1424?style=for-the-badge&logo=tauri&logoColor=22D3EE" alt="Tauri"> <img src="https://img.shields.io/badge/JavaScript-0D1424?style=for-the-badge&logo=javascript&logoColor=22D3EE" alt="JavaScript"> <a href="https://github.com/MatiasFrutos/Procly-Z"><img src="https://img.shields.io/badge/C%C3%B3digo-p%C3%BAblico-34D399?style=for-the-badge&logo=github&logoColor=white" alt="Código público"></a>
+
+<img src="./assets/proyectos/procly-procesos.webp" width="49%" alt="Procly: procesos">
+<img src="./assets/proyectos/procly-rendimiento.webp" width="49%" alt="Procly: rendimiento">
+
+<br><br>
+
+<sub>Las capturas usan datos de ejemplo.</sub>
+
+</div>
+
+### Más destacados
+
 <div align="center">
 
 <a href="https://github.com/MatiasFrutos/Aurelius-IDE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MatiasFrutos&repo=Aurelius-IDE&hide_border=true&bg_color=0D1424&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=F472B6" alt="Aurelius-IDE"></a>
